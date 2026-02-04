@@ -1,0 +1,11 @@
+/Users/nicolebencosme/Chapter04_MultiplyLib/bin/Debug/net10.0/Chapter04_MultiplyLib.deps.json
+/Users/nicolebencosme/Chapter04_MultiplyLib/bin/Debug/net10.0/Chapter04_MultiplyLib.dll
+/Users/nicolebencosme/Chapter04_MultiplyLib/bin/Debug/net10.0/Chapter04_MultiplyLib.pdb
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/Chapter04_MultiplyLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/Chapter04_MultiplyLib.AssemblyInfoInputs.cache
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/Chapter04_MultiplyLib.AssemblyInfo.cs
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/Chapter04_MultiplyLib.csproj.CoreCompileInputs.cache
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/Chapter04_MultiplyLib.dll
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/refint/Chapter04_MultiplyLib.dll
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/Chapter04_MultiplyLib.pdb
+/Users/nicolebencosme/Chapter04_MultiplyLib/obj/Debug/net10.0/ref/Chapter04_MultiplyLib.dll
